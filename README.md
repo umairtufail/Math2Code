@@ -120,6 +120,19 @@ The publisher schema-normalizes the synthetic pool for one loadable Arrow
 table (canonical string outputs, JSON-string `input`/`metadata`) — the on-disk
 source files stay byte-identical; see the dataset card for the full contract.
 
+## Container image
+
+CI builds the server image and publishes it to GitHub Container Registry on every
+push to `main`:
+
+```bash
+docker pull ghcr.io/umairtufail/math2code:latest
+docker run --rm -p 8000:8000 ghcr.io/umairtufail/math2code:latest
+```
+
+The image serves the FastAPI API; set `VLLM_API_BASE` to your vLLM endpoint
+(`docker-compose.yml` shows the full vLLM + API + UI stack).
+
 ## Training + benchmarking (GPU / API budget)
 
 ```bash
@@ -176,7 +189,7 @@ supports complex via `parse_number`'s `re±imj` handling).
 - parallel synthesis: `python scripts/generate_verified_data.py --families ode --count 350 --workers 8`
   shards generation across processes (multi-family runs stay byte-identical to `--workers 1`) and
   `SandboxPool.run_many` batches oracle verification concurrently
-- CI: ruff, mypy, 209 pytest tests, package build, Docker build, split-integrity check
+- CI: ruff, mypy, 209 pytest tests, package build, Docker build, split-integrity check, GHCR image publish
 
 See `PLAN.md` for the full blueprint and `docs/ENGINEERING_REVIEW.md` for the
 original codebase audit.
