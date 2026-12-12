@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "families": [
+    "sequences"
+  ],
+  "opts": {
+    "n_variants": 2
+  },
+  "generated": 400,
+  "contamination_dropped": 0,
+  "accepted": 400,
+  "rejected": 0,
+  "reject_reasons": {},
+  "sha256": "031e2a8ddb2cdeff3cf387a3f363ad34994a2c1fac3a160d45f13e47062d8664"
+}

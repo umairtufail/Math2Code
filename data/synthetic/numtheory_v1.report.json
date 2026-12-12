@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "families": [
+    "numtheory"
+  ],
+  "opts": {
+    "n_variants": 2
+  },
+  "generated": 800,
+  "contamination_dropped": 0,
+  "accepted": 800,
+  "rejected": 0,
+  "reject_reasons": {},
+  "sha256": "53f327f752ceb38f757fb98a0ea32d3ed6d2d80474178d130ab4937f6a608621"
+}

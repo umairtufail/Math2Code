@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "families": [
+    "ode"
+  ],
+  "opts": {
+    "n_variants": 2
+  },
+  "generated": 700,
+  "contamination_dropped": 0,
+  "accepted": 700,
+  "rejected": 0,
+  "reject_reasons": {},
+  "sha256": "4b391f0216d51bdc17851d39e4274692df7d2c0b694ffc80d91da42601bf5860"
+}

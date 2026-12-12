@@ -1,0 +1,71 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+
+# --- Tooling caches ---
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.coverage.*
+.coverage.*
+coverage.xml
+
+# --- Virtualenvs / envs ---
+.venv/
+venv/
+env/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Data (large artifacts stay out of git; version via HF Hub) ---
+data/raw/
+data/processed/
+data/train.json
+outputs/
+results/*.scored.json
+
+# --- Training artifacts ---
+outputs/
+checkpoints/
+*.pt
+*.safetensors
+*.bin
+runs/
+wandb/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# --- Notebooks scratch (keep committed notebooks, ignore checkpoints) ---
+.ipynb_checkpoints/
+
+# --- Docker ---
+*.log
+
+# synthetic-data runtime artifacts (regenerate with make synth)
+data/synthetic/*.rejected.json
+
+# regenerable training mixture (~20 MB; `make mixture` rebuilds it byte-identically)
+data/synthetic/train_mixture*.jsonl
+
+# Local agent scratch (subagent run artifacts)
+.pi-subagents/
+
+# HF Hub publish staging (rebuild with scripts/publish_hf.py)
+hf_staging/
+
+# Verification run logs (reconstruct via scripts/finalize_partial_verify.py if lost)
+m2c_*.log

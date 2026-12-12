@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "families": [
+    "multivariate"
+  ],
+  "opts": {
+    "n_variants": 2
+  },
+  "generated": 1200,
+  "contamination_dropped": 0,
+  "accepted": 1190,
+  "rejected": 10,
+  "reject_reasons": {
+    "syntax": 10
+  },
+  "sha256": "47e4bfd4fa9134dc1c204202913b40f03bc2457ed0ec96b17af126ac29d4f115"
+}
