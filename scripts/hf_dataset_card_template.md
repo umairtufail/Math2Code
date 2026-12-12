@@ -139,7 +139,7 @@ for tc in row["test_cases"]:
 
 The reference evaluation metric (bootstrap 95% CI, per-problem accuracy) and
 the sandbox are open-source at
-[github.com/umair-coder185/Math2Code](https://github.com/umair-coder185/Math2Code)
+[github.com/umairtufail/Math2Code](https://github.com/umairtufail/Math2Code)
 (`math2code/evaluation/metrics.py`, `math2code/sandbox/`).
 
 ## Integrity & contamination
